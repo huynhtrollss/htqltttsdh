@@ -1,0 +1,129 @@
+/* 🎓 Trang Giới thiệu FBU - Thiết kế hiện đại, tương tự website FBU thật */
+
+/* ===== Banner Giới thiệu ===== */
+.hero-intro {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('../img/fbu-hero.jpg') center/cover no-repeat;
+  height: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 3rem;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+.hero-intro h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.hero-intro p {
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+/* ===== Tiêu đề các phần ===== */
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #0d6efd;
+  position: relative;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background-color: #0d6efd;
+  margin: 12px auto 0;
+  border-radius: 4px;
+}
+
+/* ===== Giá trị nổi bật ===== */
+.value-item {
+  text-align: center;
+  padding: 2rem 1rem;
+  transition: all 0.3s ease;
+  border-radius: 10px;
+}
+.value-item:hover {
+  background-color: #f1f5ff;
+  box-shadow: 0 0 15px rgba(13,110,253,0.2);
+  transform: translateY(-6px);
+}
+.value-item .icon {
+  font-size: 3rem;
+  color: #0d6efd;
+  margin-bottom: 0.5rem;
+}
+
+/* ===== Thống kê ===== */
+.stats {
+  background-color: #f8f9fa;
+  padding: 3rem 0;
+  border-radius: 10px;
+}
+.stat-item {
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+.stat-item h2 {
+  font-size: 2.8rem;
+  color: #0d6efd;
+  font-weight: 700;
+}
+.stat-item p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ===== Đội ngũ lãnh đạo & giảng viên ===== */
+.team-member {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+}
+.team-member:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.team-member img {
+  height: 260px;
+  object-fit: cover;
+  border-bottom: 3px solid #0d6efd;
+}
+.team-member .card-body {
+  padding: 1rem;
+}
+.team-member h5 {
+  font-weight: 600;
+  color: #0d6efd;
+}
+.team-member p {
+  margin-bottom: 0;
+  color: #555;
+}
+
+/* ===== Campus / Hình ảnh ===== */
+.img-fluid {
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.img-fluid:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* ===== Liên hệ ===== */
+section.text-center p {
+  font-size: 1.1rem;
+  color: #333;
+}
